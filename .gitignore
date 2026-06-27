@@ -1,0 +1,77 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pkl
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python version managers
+.python-version
+Pipfile.lock
+__pypackages__/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+.dmypy.json
+
+# ---------------------------
+# IDE / Editors
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------------------------
+# OS Files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Database
+# ---------------------------
+*.db
+forensics.db
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+logs/
+
+# ---------------------------
+# Docker
+# ---------------------------
+docker-compose.override.yml
+
+# ---------------------------
+# Streamlit
+# ---------------------------
+.streamlit/
+
+# ---------------------------
+# Evaluation artifacts
+# ---------------------------
+evaluation/*.jsonl
+evaluation/*.csv
+
+# ---------------------------
+# Temporary files
+# ---------------------------
+*.tmp
+.temp/
