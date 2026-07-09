@@ -20,7 +20,9 @@ The AI Failure Forensics Tool is designed to help AI engineers build reliable, d
 - **⚡ Token Tracking**: Monitor and optimize token usage across pipeline stages
 
 ## 🏗️ Architecture
-
+<p align="center">
+  <img src="assets/ai-failure-diagrams.png" width="100%">
+</p>
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                    Client Application                        │
